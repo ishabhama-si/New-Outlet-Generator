@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>New Outlet Generator</title>
+<meta name="description" content="Turns raw client location sheets into upload-ready SI Outlet CSV files.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<header class="top">
+  <h1><span class="swipe">New Outlet</span> Generator</h1>
+  <p class="by">Developed by K-POD</p>
+  <button class="link" id="reset" hidden>Start over</button>
+</header>
+<main>
+  <section id="files" aria-labelledby="files-h">
+    <div class="sec-head"><h2 id="files-h">Add both files</h2><button class="link" id="sample">Try it with sample files</button></div>
+    <div class="drops">
+      <div class="drop" id="drop-exp"></div>
+      <div class="drop" id="drop-raw"></div>
+    </div>
+    <p class="hint">Excel or CSV. Files are read in this browser and never uploaded.</p>
+  </section>
+  <section id="settings" hidden aria-labelledby="set-h">
+    <h2 id="set-h">Values used on every new store</h2>
+    <dl class="fixed" id="fixed"></dl>
+    <details id="raw-cols"><summary>Raw sheet columns <span id="raw-sum"></span></summary><div class="grid-wrap" id="raw-map"></div></details>
+    <details id="exp-cols"><summary>Export columns <span id="exp-sum"></span></summary><div class="grid-wrap" id="exp-map"></div></details>
+  </section>
+  <section id="review" hidden aria-labelledby="rev-h">
+    <div class="sec-head"><h2 id="rev-h">Review the rows</h2><input type="search" id="search" placeholder="Search code, city or address" aria-label="Search rows"></div>
+    <div class="filters" id="filters" role="group" aria-label="Filter rows"></div>
+    <ul class="general" id="general"></ul>
+    <div class="table-wrap" tabindex="0" aria-label="Converted rows"><table id="table"></table></div>
+    <div class="pager" id="pager"></div>
+    <details id="missing" hidden><summary></summary><div class="grid-wrap"></div></details>
+  </section>
+</main>
+<footer class="bar" id="bar" hidden></footer>
+<dialog id="editor" aria-labelledby="ed-title"></dialog>
+<dialog id="ask" class="small"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="vendor/xlsx.full.min.js"></script>
+<script src="data/pincodes.js"></script>
+<script src="js/engine.js"></script>
+<script src="samples/samples.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

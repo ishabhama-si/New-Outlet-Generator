@@ -1,0 +1,8 @@
+Sr No,Store Code,Store Name,Address,City,State,Pincode,Latitude,Longitude,Manager Name,Contact No,Email ID,Store Timing,Weekly Off
+1,LUM001,Lumora Kothrud,"SHOP NO. 4, SAI ARCADE, KARVE ROAD, KOTHRUD, NEAR KOTHRUD BUS DEPOT",Pune,MH,411038,18.507412,73.807731,Rohan Kulkarni,9812300001,LUM001@example.com,,
+2,LUM002,Lumora Andheri,"Shop No 12, Galaxy Plaza, S.V. Road, Andheri West",Mumbai,Maharashtra,400058,19.119721,72.846433,Imran Sheikh,098123 00022,lum002@example.com,,
+3,LUM005,Lumora Vijay Nagar,"G-12, Orbit Mall, A.B. Road, Vijay Nagar, Opp. C21 Mall, Indore, Pin - 452010",Indore,MP,452010,22.7533,75.8937,VIKAS JAIN,+91 98123 00005,Lum005@Example.com,11 am to 9:30 pm,None
+4,LUM006,Lumora Baner,"Nr. Royal Backery, Baner Rd, Baner, Pune",Pune,Maharastra,411045,,,Sneha Joshi,9812300006 / 9812300007,lum006@example.com,10:30-07:30,Sunday
+5,800100004,Lumora CG Road,"Shop No 7, C.G. Road, Navrangpura",Ahmedabad,Gujarat,380009,,,Kavya Patel,9812300004,lum004@example.com,,
+6,LUM007,Lumora Gomti Nagar,"Shop No. 3/13-A, Vibhuti Khand, Gomti Nagar, Near Summit Building, Tal. Lucknow, Dist. Lucknow",Lucknow,UP,226010,26.8685,81.0060,Aman Verma,919812300008,lum007@example.com,"Mon-Sat 10am-8pm, Sun closed",
+7,LUM007,Lumora Gomti Nagar,"Shop No. 3/13-A, Vibhuti Khand, Gomti Nagar",Lucknow,UP,226010,26.8685,81.0060,Aman Verma,919812300008,lum007@example.com,,
